@@ -1,0 +1,6 @@
+{
+  "name": "Calculadora de Horas Extras CLT",
+  "description": "Calculadora completa e didática de horas extras de acordo com a legislação CLT, com cálculo de DSR, adicional de insalubridade e múltiplos temas de cores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
